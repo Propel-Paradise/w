@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kamani Brothers Detailing | Irving, TX</title>
+  <meta name="description" content="Kamani Brothers Detailing provides top-tier interior and exterior car detailing in Irving, TX. Book your shine today!">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- SEO & OpenGraph -->
+  <meta property="og:title" content="Kamani Brothers Detailing" />
+  <meta property="og:description" content="Interior & Exterior Car Detailing in Irving, TX. Book your shine today!" />
+  <meta property="og:image" content="logo.svg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kamani Brothers Detailing" />
+  <meta name="twitter:description" content="Professional car detailing in Irving, TX." />
+  <meta name="twitter:image" content="logo.svg" />
+</head>
+<body>
+  <!-- Social Links Settings: update links below, leave blank ("") to hide an icon -->
+  <script id="social-settings" type="application/json">
+  {
+    "facebook": "",
+    "instagram": "",
+    "whatsapp": "",
+    "tiktok": "",
+    "x": ""
+  }
+  </script>
+  <header>
+    <a href="index.html" class="logo-link" id="secret-logo"><img src="logo.svg" alt="Kamani Brothers Detailing Logo" class="logo"/></a>
+    <nav>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="social-links" id="social-links">
+      <!-- Icons will auto-populate here -->
+    </div>
+  </header>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Kamani Brothers Detailing</h1>
+      <p>Interior & Exterior Car Detailing in Irving, TX</p>
+      <a href="#booking" class="cta-btn">Book Your Shine</a>
+    </div>
+  </section>
+  <main>
+    <section id="about" class="about">
+      <h2>About Us</h2>
+      <p>Kamani Brothers Detailing is a family-owned business based in Irving, TX. We pride ourselves on delivering professional car detailing services with exceptional attention to detail, both inside and out. Your satisfaction is our top priority.</p>
+      <div class="map-responsive">
+        <iframe 
+          src="https://www.google.com/maps?q=Irving%2C%20TX&output=embed"
+          width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Our Location"></iframe>
+      </div>
+    </section>
+    <section id="services" class="services">
+      <h2>Our Services</h2>
+      <div class="service-list">
+        <div class="service-card">
+          <h3>Full Car Detailing</h3>
+          <p>A complete clean, inside and out, to restore your vehicle’s shine and comfort.</p>
+        </div>
+        <div class="service-card">
+          <h3>Interior Detailing</h3>
+          <p>Deep cleaning of seats, carpets, mats, dashboard, windows, and all interior surfaces.</p>
+        </div>
+        <div class="service-card">
+          <h3>Exterior Detailing</h3>
+          <p>Hand wash, wax, tire shine, and paint protection for a showroom finish.</p>
+        </div>
+      </div>
+    </section>
+    <section id="gallery" class="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery-grid" id="gallery-grid">
+        <!-- Images will be injected by JS -->
+      </div>
+    </section>
+    <section id="booking" class="booking">
+      <h2>Book an Appointment</h2>
+      <!-- Calendly Embed: REAL LINK -->
+      <div class="calendly-inline-widget" data-url="https://calendly.com/kamanibrothersdetailing/detailing-form" style="min-width:320px;height:630px;"></div>
+      <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+      <p style="margin-top:1em;">Prefer to call? Email us at <a href="mailto:kamanibrothersdetailing@gmail.com">kamanibrothersdetailing@gmail.com</a> or use the form below.</p>
+    </section>
+    <section id="reviews" class="reviews">
+      <h2>Customer Reviews</h2>
+      <div class="review-list" id="review-list">
+        <!-- Testimonials will be injected by JS -->
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <h2>Contact Us</h2>
+      <form 
+        action="mailto:kamanibrothersdetailing@gmail.com" 
+        method="POST"
+        enctype="text/plain"
+        id="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required aria-label="Name"/>
+        <input type="email" name="email" placeholder="Your Email" required aria-label="Email"/>
+        <textarea name="message" placeholder="How can we help you?" required aria-label="Message"></textarea>
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <button type="submit">Send Message</button>
+        <div id="form-status" role="status" aria-live="polite"></div>
+      </form>
+      <div class="contact-info">
+        <p><strong>Email:</strong> <a href="mailto:kamanibrothersdetailing@gmail.com">kamanibrothersdetailing@gmail.com</a></p>
+        <p><strong>Location:</strong> Irving, TX</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Kamani Brothers Detailing. All rights reserved.</p>
+  </footer>
+
+  <!-- Secret Settings Modal -->
+  <div id="secret-modal" style="display:none;">
+    <div id="secret-modal-bg"></div>
+    <div id="secret-modal-content" tabindex="-1">
+      <div id="secret-login" style="display:block;">
+        <h2>Admin Login</h2>
+        <form id="secret-login-form">
+          <input type="text" id="secret-username" placeholder="Username" autocomplete="username" required /><br>
+          <input type="password" id="secret-password" placeholder="Password" autocomplete="current-password" required /><br>
+          <button type="submit">Login</button>
+          <div id="secret-login-error" style="color:red;margin-top:10px;"></div>
+        </form>
+      </div>
+      <div id="secret-settings" style="display:none;">
+        <h2>Site Settings</h2>
+        <button id="secret-logout" style="float:right;">Logout</button>
+        <form id="settings-form">
+          <h3>Gallery Images</h3>
+          <div id="settings-gallery-fields"></div>
+          <button type="button" id="add-gallery-img">Add Image</button>
+          <h3>Testimonials</h3>
+          <div id="settings-testimonials-fields"></div>
+          <button type="button" id="add-testimonial">Add Testimonial</button>
+          <h3>Business Info</h3>
+          <label>
+            Business Description:<br>
+            <textarea id="settings-description" rows="3"></textarea>
+          </label>
+          <br>
+          <label>
+            Contact Email:<br>
+            <input type="email" id="settings-contact" />
+          </label>
+          <h3>Social Links</h3>
+          <div id="settings-social-fields"></div>
+          <br>
+          <button type="submit">Save Changes</button>
+          <button type="button" id="reset-site" style="margin-left:10px;">Reset to Default</button>
+        </form>
+        <div id="settings-success" style="color:green;margin-top:10px;"></div>
+      </div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
